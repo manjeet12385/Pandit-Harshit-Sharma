@@ -28,7 +28,43 @@ const getInputs = () => {
   return inputs
 }
 
+const socialMetadataPlugin = {
+  name: 'social-metadata',
+  transformIndexHtml(html) {
+    if (html.includes('name="twitter:title"')) {
+      return html
+    }
+
+    const getOpenGraphMeta = (property) => {
+      const tag = html.match(new RegExp(`<meta\\b(?=[^>]*\\bproperty="og:${property}")[^>]*>`, 'i'))
+      if (!tag) {
+        return null
+      }
+
+      const content = tag[0].match(/\bcontent="([^"]*)"/i)
+      return content ? { tag: tag[0], content: content[1] } : null
+    }
+
+    const title = getOpenGraphMeta('title')
+    const description = getOpenGraphMeta('description')
+    const image = getOpenGraphMeta('image')
+    if (!title || !description || !image) {
+      throw new Error('Cannot create Twitter metadata: Open Graph title, description, or image is missing.')
+    }
+
+    const twitterTags = [
+      ...(html.includes('name="twitter:card"') ? [] : ['<meta name="twitter:card" content="summary_large_image"/>']),
+      `<meta name="twitter:title" content="${title.content}"/>`,
+      `<meta name="twitter:description" content="${description.content}"/>`,
+      `<meta name="twitter:image" content="${image.content}"/>`
+    ].join('\n  ')
+
+    return html.replace(image.tag, `${image.tag}\n  ${twitterTags}`)
+  }
+}
+
 export default defineConfig({
+  plugins: [socialMetadataPlugin],
   build: {
     rollupOptions: {
       input: getInputs()

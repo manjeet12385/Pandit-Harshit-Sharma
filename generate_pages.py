@@ -764,7 +764,7 @@ def generate_city_html(city_info, state_sibling_cities):
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>Best Pandit in {c_en} | Maa Baglamukhi Puja & Havan Booking in {c_en} - Pandit Harshit Sharma</title>
-  <meta name="description" content="Looking for the best pandit in {c_en}? Book authentic Vedic Maa Baglamukhi Puja & Havan in {c_en} ({s_en}) with Pandit Harshit Sharma from Nalkheda Dham. Live video sankalp, court case victory, business growth. Call: +91 87690 84789."/>
+  <meta name="description" content="Looking for the best pandit in {c_en}? Book authentic Vedic Maa Baglamukhi Puja & Havan in {c_en} ({s_en}) with Pandit Harshit Sharma from Nalkheda Dham. Live video sankalp, court case victory, business growth. Call: +91 85180 05020."/>
   <meta name="keywords" content="Best Pandit in {c_en}, Pandit in {c_en}, Havan Booking in {c_en}, Maa Baglamukhi Puja in {c_en}, Famous Pandit in {c_en}, Puja Booking {c_en}, Pandit Harshit Sharma Nalkheda"/>
   <link rel="canonical" href="https://www.baglamukhi-puja.in/puja-in/{slug}"/>
 
@@ -774,6 +774,10 @@ def generate_city_html(city_info, state_sibling_cities):
   <meta property="og:title" content="Best Pandit in {c_en} | Maa Baglamukhi Puja & Havan Booking - Pandit Harshit Sharma"/>
   <meta property="og:description" content="Authentic Vedic Maa Baglamukhi Puja and Havan for devotees in {c_en} via live video sankalp from Siddhapeeth Nalkheda Dham with Pandit Harshit Sharma."/>
   <meta property="og:image" content="https://www.baglamukhi-puja.in/logo.webp"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Best Pandit in {c_en} | Maa Baglamukhi Puja & Havan Booking - Pandit Harshit Sharma"/>
+  <meta name="twitter:description" content="Authentic Vedic Maa Baglamukhi Puja and Havan for devotees in {c_en} via live video sankalp from Siddhapeeth Nalkheda Dham with Pandit Harshit Sharma."/>
+  <meta name="twitter:image" content="https://www.baglamukhi-puja.in/logo.webp"/>
 
   <link rel="icon" type="image/jpeg" href="../logo.webp"/>
   <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -794,7 +798,7 @@ def generate_city_html(city_info, state_sibling_cities):
     "provider": {{
       "@type": "Person",
       "name": "Pandit Harshit Sharma",
-      "telephone": "+918769084789",
+      "telephone": "+918518005020",
       "url": "https://www.baglamukhi-puja.in/",
       "address": {{
         "@type": "PostalAddress",
@@ -852,11 +856,11 @@ def generate_city_html(city_info, state_sibling_cities):
           <span>World Renowned Ancient Siddhapeeth • Nalkheda (M.P.) | Special Service for {c_en}</span>
         </div>
         <div class="flex items-center gap-4">
-          <a href="tel:+918769084789" class="flex items-center gap-1 hover:text-[#ffdad7]">
+          <a href="tel:+918518005020" class="flex items-center gap-1 hover:text-[#ffdad7]">
             <span class="material-symbols-outlined text-[14px]">call</span>
-            <span class="font-bold">+91 87690 84789</span>
+            <span class="font-bold">+91 85180 05020</span>
           </a>
-          <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20am%20from%20{c_en}%20and%20would%20like%20information%20regarding%20Puja%20booking." target="_blank" class="flex items-center gap-1 text-[#95f8a7] font-bold hover:underline">
+          <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20am%20from%20{c_en}%20and%20would%20like%20information%20regarding%20Puja%20booking." target="_blank" class="flex items-center gap-1 text-[#95f8a7] font-bold hover:underline">
             <span>WhatsApp Us</span>
           </a>
         </div>
@@ -882,7 +886,7 @@ def generate_city_html(city_info, state_sibling_cities):
       </nav>
 
       <div class="flex items-center gap-2">
-        <a href="tel:+918769084789" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#8d4b00] text-white text-xs font-bold shadow-md hover:bg-[#b15f00] transition-all">
+        <a href="tel:+918518005020" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#8d4b00] text-white text-xs font-bold shadow-md hover:bg-[#b15f00] transition-all">
           <span class="material-symbols-outlined text-[16px]">call</span>
           <span>Consult Now</span>
         </a>
@@ -952,11 +956,11 @@ def generate_city_html(city_info, state_sibling_cities):
 
             <!-- CTAs -->
             <div class="flex flex-wrap items-center gap-3 pt-3">
-              <a href="tel:+918769084789" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#8d4b00] text-white font-bold text-sm shadow-[0_4px_16px_rgba(141,75,0,0.3)] hover:bg-[#b15f00] transition-all transform hover:-translate-y-0.5">
+              <a href="tel:+918518005020" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#8d4b00] text-white font-bold text-sm shadow-[0_4px_16px_rgba(141,75,0,0.3)] hover:bg-[#b15f00] transition-all transform hover:-translate-y-0.5">
                 <span class="material-symbols-outlined text-[18px]">call</span>
-                <span>Call Pandit Ji: +91 87690 84789</span>
+                <span>Call Pandit Ji: +91 85180 05020</span>
               </a>
-              <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20am%20from%20{c_en}%20and%20want%20to%20book%20a%20Sankalp%20for%20Puja." target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#006b2f] text-white font-bold text-sm shadow-[0_4px_16px_rgba(0,107,47,0.25)] hover:bg-[#1e8642] transition-all transform hover:-translate-y-0.5">
+              <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20am%20from%20{c_en}%20and%20want%20to%20book%20a%20Sankalp%20for%20Puja." target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#006b2f] text-white font-bold text-sm shadow-[0_4px_16px_rgba(0,107,47,0.25)] hover:bg-[#1e8642] transition-all transform hover:-translate-y-0.5">
                 <span class="material-symbols-outlined text-[18px]">chat</span>
                 <span>Book Sankalp on WhatsApp</span>
               </a>
@@ -1013,7 +1017,7 @@ def generate_city_html(city_info, state_sibling_cities):
                 Powerful Pitambara Mahamantra samput havan for victory in court disputes, neutralization of hidden enemies, and relief from false litigation.
               </p>
             </div>
-            <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Shatru%20Vijay%20Court%20Case%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
+            <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Shatru%20Vijay%20Court%20Case%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
               <span>Book Sankalp</span>
               <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
             </a>
@@ -1030,7 +1034,7 @@ def generate_city_html(city_info, state_sibling_cities):
                 Special Lakshmi-Kuber and Baglamukhi rituals to overcome persistent business losses, heavy debt, financial blockage, and recover trapped funds.
               </p>
             </div>
-            <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Vyapar%20Vriddhi%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
+            <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Vyapar%20Vriddhi%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
               <span>Book Sankalp</span>
               <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
             </a>
@@ -1047,7 +1051,7 @@ def generate_city_html(city_info, state_sibling_cities):
                 Vedic planetary yajna to pacify malefic influences of Rahu, Ketu, Shani Sade Sati, Kaal Sarp Dosh, and Manglik Dosh to restore life balance.
               </p>
             </div>
-            <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Navgrah%20Shanti%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
+            <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Navgrah%20Shanti%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
               <span>Book Sankalp</span>
               <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
             </a>
@@ -1064,7 +1068,7 @@ def generate_city_html(city_info, state_sibling_cities):
                 Sacred 125,000 Maha Mrityunjaya mantra chanting and yajna for protection from severe chronic illnesses, accidental perils, and longevity of loved ones.
               </p>
             </div>
-            <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Maha%20Mrityunjaya%20Jaap%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
+            <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Maha%20Mrityunjaya%20Jaap%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
               <span>Book Sankalp</span>
               <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
             </a>
@@ -1081,7 +1085,7 @@ def generate_city_html(city_info, state_sibling_cities):
                 Special Vedic remedies to remove repeated delays in marriage, eliminate marital friction, and foster harmonious relations between spouses.
               </p>
             </div>
-            <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Vivah%20Badha%20Nivaran%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
+            <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20want%20to%20book%20Vivah%20Badha%20Nivaran%20Puja%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
               <span>Book Sankalp</span>
               <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
             </a>
@@ -1098,7 +1102,7 @@ def generate_city_html(city_info, state_sibling_cities):
                 Consecrated protective talisman charged with divine Maa Baglamukhi beej mantras to shield the wearer from negative energy, evil eye, and adversaries.
               </p>
             </div>
-            <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20want%20to%20order%20Siddha%20Baglamukhi%20Kavach%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
+            <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20want%20to%20order%20Siddha%20Baglamukhi%20Kavach%20for%20{c_en}." target="_blank" class="inline-flex items-center justify-center gap-1.5 w-full py-2 rounded-lg bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors">
               <span>Order Kavach</span>
               <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
             </a>
@@ -1164,7 +1168,7 @@ def generate_city_html(city_info, state_sibling_cities):
               <p class="text-xs text-[#554336]">If you wish to travel from {c_en} to Maa Baglamukhi Dham Nalkheda, please contact us in advance to schedule your puja time and stay arrangements.</p>
             </div>
           </div>
-          <a href="tel:+918769084789" class="px-5 py-2.5 rounded-full bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors shrink-0 whitespace-nowrap">
+          <a href="tel:+918518005020" class="px-5 py-2.5 rounded-full bg-[#8d4b00] text-white text-xs font-bold hover:bg-[#b15f00] transition-colors shrink-0 whitespace-nowrap">
             Plan Your Visit
           </a>
         </div>
@@ -1234,7 +1238,7 @@ def generate_city_html(city_info, state_sibling_cities):
               <span class="material-symbols-outlined text-[20px] text-[#8d4b00] group-open:rotate-180 transition-transform">expand_more</span>
             </summary>
             <p class="text-xs text-[#554336] mt-2.5 leading-relaxed">
-              Dakshina depends on the specific ritual type (Laghu Havan, Samputit Path, or 125,000 Jaap Anushthan) and the number of Vedic Brahmins required. You can call or WhatsApp Pandit Ji directly at +91 87690 84789 for transparent, nominal estimates.
+              Dakshina depends on the specific ritual type (Laghu Havan, Samputit Path, or 125,000 Jaap Anushthan) and the number of Vedic Brahmins required. You can call or WhatsApp Pandit Ji directly at +91 85180 05020 for transparent, nominal estimates.
             </p>
           </details>
 
@@ -1316,7 +1320,7 @@ def generate_city_html(city_info, state_sibling_cities):
         <div class="flex flex-col gap-2.5">
           <span class="font-['Noto_Serif',serif] font-bold text-sm text-[#8d4b00]">Direct Contact Center</span>
           <div class="text-xs text-[#554336] flex flex-col gap-1">
-            <p class="font-bold text-[#1d1c15] text-sm">+91 87690 84789</p>
+            <p class="font-bold text-[#1d1c15] text-sm">+91 85180 05020</p>
             <p class="font-bold text-[#1d1c15] text-sm">+91 91658 76908</p>
             <p class="text-[11px] text-[#006b2f] font-semibold mt-1">Available 6:00 AM to 11:00 PM IST</p>
             <p class="text-[11px] text-[#554336]">panditharshitsharma@gmail.com</p>
@@ -1339,10 +1343,10 @@ def generate_city_html(city_info, state_sibling_cities):
 
   <!-- FLOATING CALL & WHATSAPP BUTTONS -->
   <div class="fixed bottom-4 right-4 z-50 flex flex-col gap-2.5">
-    <a href="https://wa.me/918769084789?text=Hello%20Pandit%20Ji,%20I%20am%20from%20{c_en}%20and%20want%20to%20talk%20regarding%20Puja." target="_blank" class="w-12 h-12 rounded-full bg-[#25d366] text-white flex items-center justify-center shadow-xl hover:scale-110 transition-transform" title="Chat on WhatsApp">
+    <a href="https://wa.me/918518005020?text=Hello%20Pandit%20Ji,%20I%20am%20from%20{c_en}%20and%20want%20to%20talk%20regarding%20Puja." target="_blank" class="w-12 h-12 rounded-full bg-[#25d366] text-white flex items-center justify-center shadow-xl hover:scale-110 transition-transform" title="Chat on WhatsApp">
       <span class="material-symbols-outlined text-[26px]">chat</span>
     </a>
-    <a href="tel:+918769084789" class="w-12 h-12 rounded-full bg-[#8d4b00] text-white flex items-center justify-center shadow-xl hover:scale-110 transition-transform" title="Call Pandit Ji">
+    <a href="tel:+918518005020" class="w-12 h-12 rounded-full bg-[#8d4b00] text-white flex items-center justify-center shadow-xl hover:scale-110 transition-transform" title="Call Pandit Ji">
       <span class="material-symbols-outlined text-[26px]">call</span>
     </a>
   </div>
@@ -1431,6 +1435,9 @@ def generate_master_locations_html():
   <meta property="og:description" content="Explore Vedic Maa Baglamukhi Puja and Havan services across 446+ cities with Pandit Harshit Sharma from Maa Baglamukhi Dham Nalkheda."/>
   <meta property="og:image" content="https://www.baglamukhi-puja.in/logo.webp"/>
   <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="All 446+ Cities Directory | Best Pandit in Nalkheda - Pandit Harshit Sharma"/>
+  <meta name="twitter:description" content="Explore Vedic Maa Baglamukhi Puja and Havan services across 446+ cities with Pandit Harshit Sharma from Maa Baglamukhi Dham Nalkheda."/>
+  <meta name="twitter:image" content="https://www.baglamukhi-puja.in/logo.webp"/>
   <link rel="icon" type="image/jpeg" href="./logo.webp"/>
   <link href="https://fonts.googleapis.com" rel="preconnect"/>
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -1447,7 +1454,7 @@ def generate_master_locations_html():
     "@type": "LocalBusiness",
     "name": "Pandit Harshit Sharma - All India Puja Directory",
     "url": "https://www.baglamukhi-puja.in/locations",
-    "telephone": "+918769084789",
+    "telephone": "+918518005020",
     "image": "https://www.baglamukhi-puja.in/logo.webp",
     "description": "Authentic Vedic Maa Baglamukhi Puja and Havan services across all 36 Indian states and 446+ cities from Maa Baglamukhi Dham Nalkheda."
   }}
@@ -1467,11 +1474,11 @@ def generate_master_locations_html():
           <span>World Renowned Ancient Siddhapeeth • Nalkheda (M.P.) | All India Puja Services</span>
         </div>
         <div class="flex items-center gap-4">
-          <a href="tel:+918769084789" class="flex items-center gap-1 hover:text-[#ffdad7]">
+          <a href="tel:+918518005020" class="flex items-center gap-1 hover:text-[#ffdad7]">
             <span class="material-symbols-outlined text-[14px]">call</span>
-            <span class="font-bold">+91 87690 84789</span>
+            <span class="font-bold">+91 85180 05020</span>
           </a>
-          <a href="https://wa.me/918769084789" target="_blank" class="flex items-center gap-1 text-[#95f8a7] font-bold hover:underline">
+          <a href="https://wa.me/918518005020" target="_blank" class="flex items-center gap-1 text-[#95f8a7] font-bold hover:underline">
             <span>WhatsApp Us</span>
           </a>
         </div>
@@ -1496,7 +1503,7 @@ def generate_master_locations_html():
         <a class="hover:text-[#8d4b00] transition-colors" href="/contact">Contact</a>
       </nav>
 
-      <a href="tel:+918769084789" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#8d4b00] text-white text-xs font-bold shadow-md hover:bg-[#b15f00] transition-all">
+      <a href="tel:+918518005020" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#8d4b00] text-white text-xs font-bold shadow-md hover:bg-[#b15f00] transition-all">
         <span class="material-symbols-outlined text-[16px]">call</span>
         <span>Consult Now</span>
       </a>
@@ -1556,7 +1563,7 @@ def generate_master_locations_html():
   <footer class="w-full bg-[#f8f3e8] text-[#1d1c15] pt-12 pb-8 border-t border-[#dbc2b0]">
     <div class="max-w-[1200px] mx-auto px-4 md:px-8 text-center text-xs text-[#554336]">
       <p class="font-['Noto_Serif',serif] text-[#8d4b00] font-bold text-sm mb-1">Pandit Harshit Sharma • Maa Baglamukhi Dham Nalkheda (M.P.)</p>
-      <p>© 2026 All Rights Reserved. Helpline: +91 87690 84789 | +91 91658 76908</p>
+      <p>© 2026 All Rights Reserved. Helpline: +91 85180 05020 | +91 91658 76908</p>
     </div>
   </footer>
 
